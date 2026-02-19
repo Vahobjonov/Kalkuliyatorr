@@ -1,5 +1,5 @@
-var a = prompt("Birinchi raqamni kiriting").trim()
-var b = prompt("Ikkinchi raqamni kiriting").trim()
+var a = +prompt("Birinchi raqamni kiriting").trim()
+var b = +prompt("Ikkinchi raqamni kiriting").trim()
 var amal = prompt("Amalni kiriting").trim()
 var javob;
 switch (amal) {
